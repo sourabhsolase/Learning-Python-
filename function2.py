@@ -1,6 +1,6 @@
 no1=0
 no2=0
-ans=0
+ans= 0
 print("Enter First number: ")
 no1=int(input())
 print("Enter Second number: ")

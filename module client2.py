@@ -1,4 +1,4 @@
-import arithmatic import Addition,substraction
+from arithmatic import Addition,substraction
 
 def main():
  value1=int(input("enter first number"))

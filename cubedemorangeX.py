@@ -1,0 +1,16 @@
+
+
+
+
+def sumcube(no):
+
+ sum=0
+
+ for i in range(1,no+1):
+    sum=sum+(i**3)
+ 
+ return sum
+
+print(sumcube(5000000))
+#print(sumcube(8))
+    
